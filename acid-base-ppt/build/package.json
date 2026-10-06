@@ -1,0 +1,19 @@
+{
+  "name": "acid-base-ppt-build",
+  "private": true,
+  "description": "Rebuilds the Acid–Base Concepts decks (original conversion + pastel enhanced version)",
+  "scripts": {
+    "assets": "node assets.js",
+    "original": "node build_original.js",
+    "enhanced": "node build_enhanced.js",
+    "build": "node assets.js && node build_original.js && node build_enhanced.js"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-icons": "^5.7.0",
+    "sharp": "^0.35.5"
+  }
+}
